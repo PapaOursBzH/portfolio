@@ -5,6 +5,7 @@
         <h2>{{ project.title }}</h2>
         <p><strong>Date :</strong> {{ project.date }}</p>
         <p><strong>Technos :</strong> {{ project.tech.join(', ') }}</p>
+        <p v-if="project.description">{{ project.description }}</p>
         <div class="links">
           <a :href="project.site" target="_blank">Voir le projet</a>
           <a v-if="project.repo" :href="project.repo" target="_blank">GitHub</a>

@@ -16,11 +16,20 @@
   <script setup>
   import logoportfolio from '@/assets/logoportfolio.png'
   import cv from '@/assets/CV.jpg'
+  import caverne from '@/assets/caverne-du-gaming.png'
   import ProjectCard from '@/components/ProjectCard.vue'
   import ProjectModal from '@/components/ProjectModal.vue'
   import { ref } from 'vue'
   
   const projects = [
+  {
+    title: 'La Caverne du Gaming',
+    image: caverne,
+    date: 'Décembre 2026',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    description: "Site communautaire français de l'e-sport : calendrier des tournois, forum, articles et annuaire des diffuseurs. J'ai imaginé et conçu le projet, et je l'ai développé avec l'aide d'une IA.",
+    site: 'https://www.lacavernedugaming.fr'
+  },
   {
     title: 'Projet Portfolio',
     image: logoportfolio,
@@ -36,14 +45,6 @@
     tech: ['HTML', 'CSS'],
     site: 'https://papaoursbzh.github.io/',
     repo: 'https://github.com/PapaOursBzH/papaoursbzh.github.io'
-  },
-
-  {
-    title: 'Cours Dynamiser un espace commentaire',
-    image: logoportfolio,
-    date: 'Mars 2025',
-    tech: ['HTML', 'CSS'],
-    repo: 'https://github.com/PapaOursBzH/DynamiserUnEspaceDeCommentaires_DocumentsDevoir'
   }
 ]
   
